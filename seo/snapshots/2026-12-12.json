@@ -1,0 +1,1527 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:14:31+00:00",
+  "steps": {
+    "crawl": {
+      "status": "ok",
+      "source": "self-hosted crawler (requests + BeautifulSoup)",
+      "ts": "2026-12-12T06:14:29+00:00",
+      "data": {
+        "pages_crawled": 54,
+        "page_urls": [
+          "https://wayout.design/",
+          "https://wayout.design/about",
+          "https://wayout.design/about/values",
+          "https://wayout.design/about/why-way-out",
+          "https://wayout.design/accessibility",
+          "https://wayout.design/rebuild",
+          "https://wayout.design/churches",
+          "https://wayout.design/services",
+          "https://wayout.design/services/brand-design",
+          "https://wayout.design/services/web-design",
+          "https://wayout.design/services/motion-graphics",
+          "https://wayout.design/services/seo-geo",
+          "https://wayout.design/services/consulting",
+          "https://wayout.design/work",
+          "https://wayout.design/faq",
+          "https://wayout.design/book",
+          "https://wayout.design/ai-charter",
+          "https://wayout.design/legal-notice",
+          "https://wayout.design/terms-of-service",
+          "https://wayout.design/cookie-preference",
+          "https://wayout.design/privacy-policy",
+          "https://wayout.design/network",
+          "https://wayout.design/work/epoch-bjj",
+          "https://wayout.design/work/be-social",
+          "https://wayout.design/work/bless-the-youth",
+          "https://wayout.design/work/conspiracy-board-shop",
+          "https://wayout.design/work/law-offices-of-mary-jordan",
+          "https://wayout.design/work/nest-run-club",
+          "https://wayout.design/work/neurodesign-coach",
+          "https://wayout.design/work/rock-hill-finds",
+          "https://wayout.design/work/tristin-grace-housekeeping",
+          "https://wayout.design/work/tuning-fork-solutions",
+          "https://wayout.design/work/wilmington-fc",
+          "https://wayout.design/insights",
+          "https://wayout.design/insights/what-you-lose-when-your-branding-project-gets-handed-off-three-times",
+          "https://wayout.design/insights/what-churches-get-wrong-about-visual-identity-and-why-it-matters-for-trust-not-vanity",
+          "https://wayout.design/insights/why-referrals-dry-up-the-moment-you-stop-asking-for-them",
+          "https://wayout.design/insights/what-happened-to-blanding-and-why-brands-are-getting-human-again",
+          "https://wayout.design/insights/position-before-style-how-to-find-what-sets-your-business-apart",
+          "https://wayout.design/insights/meet-the-best-brand-designer-in-wilmington-nc",
+          "https://wayout.design/insights/why-im-the-best-web-designer-in-wilmington-nc",
+          "https://wayout.design/insights/what-is-a-brand-voice-and-does-your-small-business-need-one",
+          "https://wayout.design/insights/how-to-develop-a-brand-voice",
+          "https://wayout.design/insights/why-chasing-brand-trends-costs-you-more-than-it-gives",
+          "https://wayout.design/insights/author/jackson-rowell",
+          "https://wayout.design/book?for=brand",
+          "https://wayout.design/book?for=web",
+          "https://wayout.design/book?for=rebuild",
+          "https://wayout.design/book?for=motion",
+          "https://wayout.design/book?for=seo",
+          "https://wayout.design/book?for=consulting",
+          "https://wayout.design/network/apply",
+          "https://wayout.design/insights?category=branding",
+          "https://wayout.design/insights?category=web-design"
+        ],
+        "broken_links": [
+          {
+            "page": "https://wayout.design/",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#b1d2dedfc5d0d2c5f1c6d0c8dec4c59fd5d4c2d8d6df",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/about",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#25464a4b514446516552445c4a50510b4140564c424b",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/about/values",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#76151918021715023601170f190302581213051f1118",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/about/why-way-out",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#cfaca0a1bbaeacbb8fb8aeb6a0babbe1abaabca6a8a1",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/accessibility",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#50333f3e24313324102731293f25247e34352339373e",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/accessibility",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#96f5f9f8e2f7f5e2d6e1f7eff9e3e2b8f2f3e5fff1f8",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/rebuild",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#adcec2c3d9ccced9eddaccd4c2d8d983c9c8dec4cac3",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/churches",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#96f5f9f8e2f7f5e2d6e1f7eff9e3e2b8f2f3e5fff1f8",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/services",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#88ebe7e6fce9ebfcc8ffe9f1e7fdfca6ecedfbe1efe6",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/services/brand-design",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#e88b87869c898b9ca89f8991879d9cc68c8d9b818f86",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/services/web-design",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#680b07061c090b1c281f0911071d1c460c0d1b010f06",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/services/motion-graphics",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#b1d2dedfc5d0d2c5f1c6d0c8dec4c59fd5d4c2d8d6df",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/services/seo-geo",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#a9cac6c7ddc8cadde9dec8d0c6dcdd87cdccdac0cec7",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/services/consulting",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#ef8c80819b8e8c9baf988e96809a9bc18b8a9c868881",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#1f7c70716b7e7c6b5f687e66706a6b317b7a6c767871",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/faq",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#17747879637674635760766e786263397372647e7079",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#8fece0e1fbeeecfbcff8eef6e0fafba1ebeafce6e8e1",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#c1a2aeafb5a0a2b581b6a0b8aeb4b5efa5a4b2a8a6af",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/ai-charter",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#690a06071d080a1d291e0810061c1d470d0c1a000e07",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/legal-notice",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#197a76776d787a6d596e7860766c6d377d7c6a707e77",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/legal-notice",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#ff9c90918b9e9c8bbf889e86908a8bd19b9a8c969891",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/terms-of-service",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/terms-of-service",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#67040809130604132710061e081213490302140e0009",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/cookie-preference",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#26454948524745526651475f495352084243554f4148",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/cookie-preference",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#a0c3cfced4c1c3d4e0d7c1d9cfd5d48ec4c5d3c9c7ce",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/privacy-policy",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/privacy-policy",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#d1b2bebfa5b0b2a591a6b0a8bea4a5ffb5b4a2b8b6bf",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/network",
+            "link": "https://besocialilm.com",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/network",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#f89b97968c999b8cb88f9981978d8cd69c9d8b919f96",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/epoch-bjj",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#a3c0cccdd7c2c0d7e3d4c2daccd6d78dc7c6d0cac4cd",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/be-social",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#23404c4d574240576354425a4c56570d4746504a444d",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/bless-the-youth",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#07646869736664734770667e687273296362746e6069",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/conspiracy-board-shop",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#e784888993868493a790869e889293c98382948e8089",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/law-offices-of-mary-jordan",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#37545859435654437740564e584243195352445e5059",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/nest-run-club",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#67040809130604132710061e081213490302140e0009",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/neurodesign-coach",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#5e3d31302a3f3d2a1e293f27312b2a703a3b2d373930",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/rock-hill-finds",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#b6d5d9d8c2d7d5c2f6c1d7cfd9c3c298d2d3c5dfd1d8",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/tristin-grace-housekeeping",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#3d5e5253495c5e497d4a5c445248491359584e545a53",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/tuning-fork-solutions",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#13707c7d677270675364726a7c66673d7776607a747d",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/work/wilmington-fc",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#f89b97968c999b8cb88f9981978d8cd69c9d8b919f96",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#31525e5f45505245714650485e44451f55544258565f",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/what-you-lose-when-your-branding-project-gets-handed-off-three-times",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#54373b3a203537201423352d3b21207a3031273d333a",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/what-churches-get-wrong-about-visual-identity-and-why-it-matters-for-trust-not-vanity",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#3a5955544e5b594e7a4d5b43554f4e145e5f49535d54",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/why-referrals-dry-up-the-moment-you-stop-asking-for-them",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#37545859435654437740564e584243195352445e5059",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/what-happened-to-blanding-and-why-brands-are-getting-human-again",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#6c0f0302180d0f182c1b0d150319184208091f050b02",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/position-before-style-how-to-find-what-sets-your-business-apart",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#2a4945445e4b495e6a5d4b53455f5e044e4f59434d44",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/meet-the-best-brand-designer-in-wilmington-nc",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#a6c5c9c8d2c7c5d2e6d1c7dfc9d3d288c2c3d5cfc1c8",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/why-im-the-best-web-designer-in-wilmington-nc",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#57343839233634231720362e382223793332243e3039",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/what-is-a-brand-voice-and-does-your-small-business-need-one",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#197a76776d787a6d596e7860766c6d377d7c6a707e77",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/how-to-develop-a-brand-voice",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#d3b0bcbda7b2b0a793a4b2aabca6a7fdb7b6a0bab4bd",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/why-chasing-brand-trends-costs-you-more-than-it-gives",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#13707c7d677270675364726a7c66673d7776607a747d",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights/author/jackson-rowell",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#31525e5f45505245714650485e44451f55544258565f",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=brand",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#75161a1b011416013502140c1a00015b1110061c121b",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=web",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#8be8e4e5ffeae8ffcbfceaf2e4feffa5efeef8e2ece5",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=web",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#b7d4d8d9c3d6d4c3f7c0d6ced8c2c399d3d2c4ded0d9",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=rebuild",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#0a6965647e6b697e4a7d6b73657f7e246e6f79636d64",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=rebuild",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#0e6d61607a6f6d7a4e796f77617b7a206a6b7d676960",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=motion",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#9efdf1f0eafffdeadee9ffe7f1ebeab0fafbedf7f9f0",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=motion",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#e784888993868493a790869e889293c98382948e8089",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=seo",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#4b2824253f2a283f0b3c2a32243e3f652f2e38222c25",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=seo",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#9ffcf0f1ebfefcebdfe8fee6f0eaebb1fbfaecf6f8f1",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=consulting",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#80e3efeef4e1e3f4c0f7e1f9eff5f4aee4e5f3e9e7ee",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/book?for=consulting",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#c3a0acadb7a2a0b783b4a2baacb6b7eda7a6b0aaa4ad",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/network/apply",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#84e7ebeaf0e5e7f0c4f3e5fdebf1f0aae0e1f7ede3ea",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights?category=branding",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#67040809130604132710061e081213490302140e0009",
+            "status": 404
+          },
+          {
+            "page": "https://wayout.design/insights?category=web-design",
+            "link": "https://wayout.design/cdn-cgi/l/email-protection#c1a2aeafb5a0a2b581b6a0b8aeb4b5efa5a4b2a8a6af",
+            "status": 404
+          }
+        ],
+        "broken_link_count": 66,
+        "pages_missing_alt": [
+          {
+            "url": "https://wayout.design/",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/about",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/about/values",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/about/why-way-out",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/accessibility",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/rebuild",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/churches",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/services",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/services/brand-design",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/services/web-design",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/services/motion-graphics",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/services/seo-geo",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/services/consulting",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/faq",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/book",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/ai-charter",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/legal-notice",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/terms-of-service",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/cookie-preference",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/privacy-policy",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/network",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/epoch-bjj",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/be-social",
+            "images": [
+              "/assets/img/law-offices-of-mary-jordan.jpg?v=2",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/bless-the-youth",
+            "images": [
+              "/assets/img/rock-hill-finds.jpg?v=2",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/conspiracy-board-shop",
+            "images": [
+              "/assets/img/be-social.jpg?v=4",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/law-offices-of-mary-jordan",
+            "images": [
+              "/assets/img/tristin-grace-housekeeping.jpg?v=2",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/nest-run-club",
+            "images": [
+              "/assets/img/tuning-fork-solutions.jpg?v=2",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/neurodesign-coach",
+            "images": [
+              "/assets/img/bless-the-youth.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/rock-hill-finds",
+            "images": [
+              "/assets/img/wilmington-fc.jpg?v=4",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/tristin-grace-housekeeping",
+            "images": [
+              "/assets/img/neurodesign-coach.jpg?v=4",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/tuning-fork-solutions",
+            "images": [
+              "/assets/img/conspiracy-board-shop.jpg?v=4",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/work/wilmington-fc",
+            "images": [
+              "/assets/img/nest-run-club.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/what-you-lose-when-your-branding-project-gets-handed-off-three-times",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/what-churches-get-wrong-about-visual-identity-and-why-it-matters-for-trust-not-vanity",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/why-referrals-dry-up-the-moment-you-stop-asking-for-them",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/what-happened-to-blanding-and-why-brands-are-getting-human-again",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/position-before-style-how-to-find-what-sets-your-business-apart",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/meet-the-best-brand-designer-in-wilmington-nc",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/why-im-the-best-web-designer-in-wilmington-nc",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/what-is-a-brand-voice-and-does-your-small-business-need-one",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/how-to-develop-a-brand-voice",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/why-chasing-brand-trends-costs-you-more-than-it-gives",
+            "images": [
+              "/assets/img/jackson.jpg",
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights/author/jackson-rowell",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/book?for=brand",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/book?for=web",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/book?for=rebuild",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/book?for=motion",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/book?for=seo",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/book?for=consulting",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/network/apply",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights?category=branding",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          },
+          {
+            "url": "https://wayout.design/insights?category=web-design",
+            "images": [
+              "/assets/svg/logo-full.svg"
+            ]
+          }
+        ],
+        "pages_missing_alt_count": 54,
+        "duplicate_titles": {
+          "Free Visual Check | Way Out Custom Branding, Wilmington, NC": [
+            "https://wayout.design/book",
+            "https://wayout.design/book?for=brand",
+            "https://wayout.design/book?for=web",
+            "https://wayout.design/book?for=rebuild",
+            "https://wayout.design/book?for=motion",
+            "https://wayout.design/book?for=seo",
+            "https://wayout.design/book?for=consulting"
+          ]
+        },
+        "duplicate_meta_descriptions": {
+          "Ask for a Free Visual Check from Way Out Custom Branding in Wilmington, NC: a short list of where your brand and website fall behind your reputation.": [
+            "https://wayout.design/book",
+            "https://wayout.design/book?for=brand",
+            "https://wayout.design/book?for=web",
+            "https://wayout.design/book?for=rebuild",
+            "https://wayout.design/book?for=motion",
+            "https://wayout.design/book?for=seo",
+            "https://wayout.design/book?for=consulting"
+          ],
+          "Notes on brand and website design for small businesses, from Way Out Custom Branding in Wilmington, NC.": [
+            "https://wayout.design/insights",
+            "https://wayout.design/insights?category=branding",
+            "https://wayout.design/insights?category=web-design"
+          ]
+        },
+        "duplicate_meta_description_pages": 10,
+        "missing_meta_description": [],
+        "near_duplicate_pairs": [
+          {
+            "a": "https://wayout.design/book",
+            "b": "https://wayout.design/book?for=brand",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book",
+            "b": "https://wayout.design/book?for=web",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book",
+            "b": "https://wayout.design/book?for=rebuild",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book",
+            "b": "https://wayout.design/book?for=motion",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book",
+            "b": "https://wayout.design/book?for=seo",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book",
+            "b": "https://wayout.design/book?for=consulting",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/work/bless-the-youth",
+            "b": "https://wayout.design/work/neurodesign-coach",
+            "similarity": 0.916
+          },
+          {
+            "a": "https://wayout.design/work/bless-the-youth",
+            "b": "https://wayout.design/work/rock-hill-finds",
+            "similarity": 0.909
+          },
+          {
+            "a": "https://wayout.design/work/neurodesign-coach",
+            "b": "https://wayout.design/work/rock-hill-finds",
+            "similarity": 0.905
+          },
+          {
+            "a": "https://wayout.design/insights",
+            "b": "https://wayout.design/insights?category=branding",
+            "similarity": 0.998
+          },
+          {
+            "a": "https://wayout.design/insights",
+            "b": "https://wayout.design/insights?category=web-design",
+            "similarity": 0.998
+          },
+          {
+            "a": "https://wayout.design/book?for=brand",
+            "b": "https://wayout.design/book?for=web",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=brand",
+            "b": "https://wayout.design/book?for=rebuild",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=brand",
+            "b": "https://wayout.design/book?for=motion",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=brand",
+            "b": "https://wayout.design/book?for=seo",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=brand",
+            "b": "https://wayout.design/book?for=consulting",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=web",
+            "b": "https://wayout.design/book?for=rebuild",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=web",
+            "b": "https://wayout.design/book?for=motion",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=web",
+            "b": "https://wayout.design/book?for=seo",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=web",
+            "b": "https://wayout.design/book?for=consulting",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=rebuild",
+            "b": "https://wayout.design/book?for=motion",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=rebuild",
+            "b": "https://wayout.design/book?for=seo",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=rebuild",
+            "b": "https://wayout.design/book?for=consulting",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=motion",
+            "b": "https://wayout.design/book?for=seo",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=motion",
+            "b": "https://wayout.design/book?for=consulting",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/book?for=seo",
+            "b": "https://wayout.design/book?for=consulting",
+            "similarity": 1.0
+          },
+          {
+            "a": "https://wayout.design/insights?category=branding",
+            "b": "https://wayout.design/insights?category=web-design",
+            "similarity": 0.998
+          }
+        ],
+        "duplicate_content_pages": 13,
+        "noindex_pages": [
+          "https://wayout.design/network/apply"
+        ],
+        "fetch_errors": []
+      }
+    },
+    "pagespeed": {
+      "status": "error",
+      "source": "Google PageSpeed Insights API v5",
+      "ts": "2026-12-12T06:14:31+00:00",
+      "data": {
+        "errors": {
+          "https://wayout.design/": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2F&strategy=mobile&category=performance&category=accessibility&c",
+          "https://wayout.design/about": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Fabout&strategy=mobile&category=performance&category=accessibil",
+          "https://wayout.design/accessibility": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Faccessibility&strategy=mobile&category=performance&category=ac",
+          "https://wayout.design/rebuild": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Frebuild&strategy=mobile&category=performance&category=accessib",
+          "https://wayout.design/churches": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Fchurches&strategy=mobile&category=performance&category=accessi",
+          "https://wayout.design/services": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Fservices&strategy=mobile&category=performance&category=accessi",
+          "https://wayout.design/work": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Fwork&strategy=mobile&category=performance&category=accessibili",
+          "https://wayout.design/faq": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Ffaq&strategy=mobile&category=performance&category=accessibilit",
+          "https://wayout.design/book": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Fbook&strategy=mobile&category=performance&category=accessibili",
+          "https://wayout.design/ai-charter": "429 Client Error: Too Many Requests for url: https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3A%2F%2Fwayout.design%2Fai-charter&strategy=mobile&category=performance&category=acces"
+        }
+      },
+      "note": "No PageSpeed results"
+    },
+    "gsc": {
+      "status": "needs_human",
+      "source": "Google Search Console API (searchanalytics.query)",
+      "ts": "2026-12-12T06:14:31+00:00",
+      "data": null,
+      "note": "GSC_SERVICE_ACCOUNT_JSON not set. One-time setup: Google Cloud project -> enable Search Console API -> service account -> add it as a user on the wayout.design GSC property."
+    },
+    "geo": {
+      "status": "needs_human",
+      "source": "DIY prompt log across configured LLM APIs",
+      "ts": "2026-12-12T06:14:31+00:00",
+      "data": {
+        "missing_keys": [
+          "gemini (GEMINI_API_KEY)",
+          "openrouter (OPENROUTER_API_KEY)",
+          "anthropic (ANTHROPIC_API_KEY)",
+          "exa (EXA_API_KEY)"
+        ]
+      },
+      "note": "No GEO provider keys set (GEMINI_API_KEY / OPENROUTER_API_KEY / ANTHROPIC_API_KEY)."
+    }
+  },
+  "queue_activity": {
+    "content": {
+      "id": "website-design-for-electricians-in-hampstead-nc",
+      "item": "Website design for electricians in Hampstead NC",
+      "status": "brief",
+      "notes": "Trade x town page. Must be genuinely local (service area, local specifics), not a find-and-replace clone, or it becomes duplicate content.",
+      "priority": 3,
+      "added": "2026-09-22",
+      "source": "growth plan",
+      "type": "trade_town",
+      "draft": "drafts/content/2026-12-12-website-design-for-electricians-in-hampstead-nc.md",
+      "history": [
+        {
+          "status": "brief",
+          "ts": "2026-12-12T06:14:31+00:00",
+          "by": "seo-growth",
+          "note": "brief-only"
+        }
+      ]
+    },
+    "outreach": null
+  },
+  "diff": {
+    "first_run": false,
+    "previous_date": "2026-12-10",
+    "crawl": {
+      "new_broken_links": [
+        {
+          "page": "https://wayout.design/",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b1d2dedfc5d0d2c5f1c6d0c8dec4c59fd5d4c2d8d6df"
+        },
+        {
+          "page": "https://wayout.design/about",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#25464a4b514446516552445c4a50510b4140564c424b"
+        },
+        {
+          "page": "https://wayout.design/about/values",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#76151918021715023601170f190302581213051f1118"
+        },
+        {
+          "page": "https://wayout.design/about/why-way-out",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#cfaca0a1bbaeacbb8fb8aeb6a0babbe1abaabca6a8a1"
+        },
+        {
+          "page": "https://wayout.design/accessibility",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#50333f3e24313324102731293f25247e34352339373e"
+        },
+        {
+          "page": "https://wayout.design/accessibility",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#96f5f9f8e2f7f5e2d6e1f7eff9e3e2b8f2f3e5fff1f8"
+        },
+        {
+          "page": "https://wayout.design/ai-charter",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#690a06071d080a1d291e0810061c1d470d0c1a000e07"
+        },
+        {
+          "page": "https://wayout.design/book",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#8fece0e1fbeeecfbcff8eef6e0fafba1ebeafce6e8e1"
+        },
+        {
+          "page": "https://wayout.design/book",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#c1a2aeafb5a0a2b581b6a0b8aeb4b5efa5a4b2a8a6af"
+        },
+        {
+          "page": "https://wayout.design/book?for=brand",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#75161a1b011416013502140c1a00015b1110061c121b"
+        },
+        {
+          "page": "https://wayout.design/book?for=consulting",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#80e3efeef4e1e3f4c0f7e1f9eff5f4aee4e5f3e9e7ee"
+        },
+        {
+          "page": "https://wayout.design/book?for=consulting",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#c3a0acadb7a2a0b783b4a2baacb6b7eda7a6b0aaa4ad"
+        },
+        {
+          "page": "https://wayout.design/book?for=motion",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#9efdf1f0eafffdeadee9ffe7f1ebeab0fafbedf7f9f0"
+        },
+        {
+          "page": "https://wayout.design/book?for=motion",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#e784888993868493a790869e889293c98382948e8089"
+        },
+        {
+          "page": "https://wayout.design/book?for=rebuild",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#0a6965647e6b697e4a7d6b73657f7e246e6f79636d64"
+        },
+        {
+          "page": "https://wayout.design/book?for=rebuild",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#0e6d61607a6f6d7a4e796f77617b7a206a6b7d676960"
+        },
+        {
+          "page": "https://wayout.design/book?for=seo",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#4b2824253f2a283f0b3c2a32243e3f652f2e38222c25"
+        },
+        {
+          "page": "https://wayout.design/book?for=seo",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#9ffcf0f1ebfefcebdfe8fee6f0eaebb1fbfaecf6f8f1"
+        },
+        {
+          "page": "https://wayout.design/book?for=web",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#8be8e4e5ffeae8ffcbfceaf2e4feffa5efeef8e2ece5"
+        },
+        {
+          "page": "https://wayout.design/book?for=web",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b7d4d8d9c3d6d4c3f7c0d6ced8c2c399d3d2c4ded0d9"
+        },
+        {
+          "page": "https://wayout.design/churches",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#96f5f9f8e2f7f5e2d6e1f7eff9e3e2b8f2f3e5fff1f8"
+        },
+        {
+          "page": "https://wayout.design/cookie-preference",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#26454948524745526651475f495352084243554f4148"
+        },
+        {
+          "page": "https://wayout.design/cookie-preference",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#a0c3cfced4c1c3d4e0d7c1d9cfd5d48ec4c5d3c9c7ce"
+        },
+        {
+          "page": "https://wayout.design/faq",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#17747879637674635760766e786263397372647e7079"
+        },
+        {
+          "page": "https://wayout.design/insights",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#31525e5f45505245714650485e44451f55544258565f"
+        },
+        {
+          "page": "https://wayout.design/insights/author/jackson-rowell",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#31525e5f45505245714650485e44451f55544258565f"
+        },
+        {
+          "page": "https://wayout.design/insights/how-to-develop-a-brand-voice",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#d3b0bcbda7b2b0a793a4b2aabca6a7fdb7b6a0bab4bd"
+        },
+        {
+          "page": "https://wayout.design/insights/meet-the-best-brand-designer-in-wilmington-nc",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#a6c5c9c8d2c7c5d2e6d1c7dfc9d3d288c2c3d5cfc1c8"
+        },
+        {
+          "page": "https://wayout.design/insights/position-before-style-how-to-find-what-sets-your-business-apart",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#2a4945445e4b495e6a5d4b53455f5e044e4f59434d44"
+        },
+        {
+          "page": "https://wayout.design/insights/what-churches-get-wrong-about-visual-identity-and-why-it-matters-for-trust-not-vanity",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#3a5955544e5b594e7a4d5b43554f4e145e5f49535d54"
+        },
+        {
+          "page": "https://wayout.design/insights/what-happened-to-blanding-and-why-brands-are-getting-human-again",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#6c0f0302180d0f182c1b0d150319184208091f050b02"
+        },
+        {
+          "page": "https://wayout.design/insights/what-is-a-brand-voice-and-does-your-small-business-need-one",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#197a76776d787a6d596e7860766c6d377d7c6a707e77"
+        },
+        {
+          "page": "https://wayout.design/insights/what-you-lose-when-your-branding-project-gets-handed-off-three-times",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#54373b3a203537201423352d3b21207a3031273d333a"
+        },
+        {
+          "page": "https://wayout.design/insights/why-chasing-brand-trends-costs-you-more-than-it-gives",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#13707c7d677270675364726a7c66673d7776607a747d"
+        },
+        {
+          "page": "https://wayout.design/insights/why-im-the-best-web-designer-in-wilmington-nc",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#57343839233634231720362e382223793332243e3039"
+        },
+        {
+          "page": "https://wayout.design/insights/why-referrals-dry-up-the-moment-you-stop-asking-for-them",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#37545859435654437740564e584243195352445e5059"
+        },
+        {
+          "page": "https://wayout.design/insights?category=branding",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#67040809130604132710061e081213490302140e0009"
+        },
+        {
+          "page": "https://wayout.design/insights?category=web-design",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#c1a2aeafb5a0a2b581b6a0b8aeb4b5efa5a4b2a8a6af"
+        },
+        {
+          "page": "https://wayout.design/legal-notice",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#197a76776d787a6d596e7860766c6d377d7c6a707e77"
+        },
+        {
+          "page": "https://wayout.design/legal-notice",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#ff9c90918b9e9c8bbf889e86908a8bd19b9a8c969891"
+        },
+        {
+          "page": "https://wayout.design/network",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#f89b97968c999b8cb88f9981978d8cd69c9d8b919f96"
+        },
+        {
+          "page": "https://wayout.design/network/apply",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#84e7ebeaf0e5e7f0c4f3e5fdebf1f0aae0e1f7ede3ea"
+        },
+        {
+          "page": "https://wayout.design/privacy-policy",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#d1b2bebfa5b0b2a591a6b0a8bea4a5ffb5b4a2b8b6bf"
+        },
+        {
+          "page": "https://wayout.design/rebuild",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#adcec2c3d9ccced9eddaccd4c2d8d983c9c8dec4cac3"
+        },
+        {
+          "page": "https://wayout.design/services",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#88ebe7e6fce9ebfcc8ffe9f1e7fdfca6ecedfbe1efe6"
+        },
+        {
+          "page": "https://wayout.design/services/brand-design",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#e88b87869c898b9ca89f8991879d9cc68c8d9b818f86"
+        },
+        {
+          "page": "https://wayout.design/services/consulting",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#ef8c80819b8e8c9baf988e96809a9bc18b8a9c868881"
+        },
+        {
+          "page": "https://wayout.design/services/motion-graphics",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b1d2dedfc5d0d2c5f1c6d0c8dec4c59fd5d4c2d8d6df"
+        },
+        {
+          "page": "https://wayout.design/services/seo-geo",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#a9cac6c7ddc8cadde9dec8d0c6dcdd87cdccdac0cec7"
+        },
+        {
+          "page": "https://wayout.design/services/web-design",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#680b07061c090b1c281f0911071d1c460c0d1b010f06"
+        },
+        {
+          "page": "https://wayout.design/terms-of-service",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#67040809130604132710061e081213490302140e0009"
+        },
+        {
+          "page": "https://wayout.design/work",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#1f7c70716b7e7c6b5f687e66706a6b317b7a6c767871"
+        },
+        {
+          "page": "https://wayout.design/work/be-social",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#23404c4d574240576354425a4c56570d4746504a444d"
+        },
+        {
+          "page": "https://wayout.design/work/bless-the-youth",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#07646869736664734770667e687273296362746e6069"
+        },
+        {
+          "page": "https://wayout.design/work/conspiracy-board-shop",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#e784888993868493a790869e889293c98382948e8089"
+        },
+        {
+          "page": "https://wayout.design/work/epoch-bjj",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#a3c0cccdd7c2c0d7e3d4c2daccd6d78dc7c6d0cac4cd"
+        },
+        {
+          "page": "https://wayout.design/work/law-offices-of-mary-jordan",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#37545859435654437740564e584243195352445e5059"
+        },
+        {
+          "page": "https://wayout.design/work/nest-run-club",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#67040809130604132710061e081213490302140e0009"
+        },
+        {
+          "page": "https://wayout.design/work/neurodesign-coach",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#5e3d31302a3f3d2a1e293f27312b2a703a3b2d373930"
+        },
+        {
+          "page": "https://wayout.design/work/rock-hill-finds",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b6d5d9d8c2d7d5c2f6c1d7cfd9c3c298d2d3c5dfd1d8"
+        },
+        {
+          "page": "https://wayout.design/work/tristin-grace-housekeeping",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#3d5e5253495c5e497d4a5c445248491359584e545a53"
+        },
+        {
+          "page": "https://wayout.design/work/tuning-fork-solutions",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#13707c7d677270675364726a7c66673d7776607a747d"
+        },
+        {
+          "page": "https://wayout.design/work/wilmington-fc",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#f89b97968c999b8cb88f9981978d8cd69c9d8b919f96"
+        }
+      ],
+      "fixed_broken_links": [
+        {
+          "page": "https://wayout.design/",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#89eae6e7fde8eafdc9fee8f0e6fcfda7edecfae0eee7"
+        },
+        {
+          "page": "https://wayout.design/about",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#50333f3e24313324102731293f25247e34352339373e"
+        },
+        {
+          "page": "https://wayout.design/about/values",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#d9bab6b7adb8baad99aeb8a0b6acadf7bdbcaab0beb7"
+        },
+        {
+          "page": "https://wayout.design/about/why-way-out",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b3d0dcddc7d2d0c7f3c4d2cadcc6c79dd7d6c0dad4dd"
+        },
+        {
+          "page": "https://wayout.design/accessibility",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#0c6f6362786d6f784c7b6d756379782268697f656b62"
+        },
+        {
+          "page": "https://wayout.design/accessibility",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#33505c5d475250477344524a5c46471d5756405a545d"
+        },
+        {
+          "page": "https://wayout.design/ai-charter",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#9af9f5f4eefbf9eedaedfbe3f5efeeb4feffe9f3fdf4"
+        },
+        {
+          "page": "https://wayout.design/book",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#e4878b8a90858790a493859d8b9190ca8081978d838a"
+        },
+        {
+          "page": "https://wayout.design/book?for=brand",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#41222e2f35202235013620382e34356f25243228262f"
+        },
+        {
+          "page": "https://wayout.design/book?for=brand",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#dbb8b4b5afbab8af9bacbaa2b4aeaff5bfbea8b2bcb5"
+        },
+        {
+          "page": "https://wayout.design/book?for=consulting",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#2d4e4243594c4e596d5a4c544258590349485e444a43"
+        },
+        {
+          "page": "https://wayout.design/book?for=consulting",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#2e4d41405a4f4d5a6e594f57415b5a004a4b5d474940"
+        },
+        {
+          "page": "https://wayout.design/book?for=motion",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#24474b4a504547506453455d4b51500a4041574d434a"
+        },
+        {
+          "page": "https://wayout.design/book?for=motion",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#680b07061c090b1c281f0911071d1c460c0d1b010f06"
+        },
+        {
+          "page": "https://wayout.design/book?for=rebuild",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#47242829332624330730263e283233692322342e2029"
+        },
+        {
+          "page": "https://wayout.design/book?for=rebuild",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#9af9f5f4eefbf9eedaedfbe3f5efeeb4feffe9f3fdf4"
+        },
+        {
+          "page": "https://wayout.design/book?for=seo",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#0e6d61607a6f6d7a4e796f77617b7a206a6b7d676960"
+        },
+        {
+          "page": "https://wayout.design/book?for=seo",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#8ae9e5e4feebe9fecafdebf3e5fffea4eeeff9e3ede4"
+        },
+        {
+          "page": "https://wayout.design/book?for=web",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#284b47465c494b5c685f4951475d5c064c4d5b414f46"
+        },
+        {
+          "page": "https://wayout.design/book?for=web",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#f99a96978d989a8db98e9880968c8dd79d9c8a909e97"
+        },
+        {
+          "page": "https://wayout.design/churches",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b4d7dbdac0d5d7c0f4c3d5cddbc1c09ad0d1c7ddd3da"
+        },
+        {
+          "page": "https://wayout.design/cookie-preference",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#51323e3f25303225112630283e24257f35342238363f"
+        },
+        {
+          "page": "https://wayout.design/cookie-preference",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#70131f1e04111304300711091f05045e14150319171e"
+        },
+        {
+          "page": "https://wayout.design/faq",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#5c3f3332283d3f281c2b3d253329287238392f353b32"
+        },
+        {
+          "page": "https://wayout.design/insights",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b9dad6d7cdd8dacdf9ced8c0d6cccd97dddccad0ded7"
+        },
+        {
+          "page": "https://wayout.design/insights/author/jackson-rowell",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#c2a1adacb6a3a1b682b5a3bbadb7b6eca6a7b1aba5ac"
+        },
+        {
+          "page": "https://wayout.design/insights/how-to-develop-a-brand-voice",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#15767a7b617476615562746c7a60613b7170667c727b"
+        },
+        {
+          "page": "https://wayout.design/insights/meet-the-best-brand-designer-in-wilmington-nc",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#91f2feffe5f0f2e5d1e6f0e8fee4e5bff5f4e2f8f6ff"
+        },
+        {
+          "page": "https://wayout.design/insights/position-before-style-how-to-find-what-sets-your-business-apart",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#294a46475d484a5d695e4850465c5d074d4c5a404e47"
+        },
+        {
+          "page": "https://wayout.design/insights/what-churches-get-wrong-about-visual-identity-and-why-it-matters-for-trust-not-vanity",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#bbd8d4d5cfdad8cffbccdac2d4cecf95dfdec8d2dcd5"
+        },
+        {
+          "page": "https://wayout.design/insights/what-happened-to-blanding-and-why-brands-are-getting-human-again",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#9dfef2f3e9fcfee9ddeafce4f2e8e9b3f9f8eef4faf3"
+        },
+        {
+          "page": "https://wayout.design/insights/what-is-a-brand-voice-and-does-your-small-business-need-one",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#12717d7c667371665265736b7d67663c7677617b757c"
+        },
+        {
+          "page": "https://wayout.design/insights/what-you-lose-when-your-branding-project-gets-handed-off-three-times",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b0d3dfdec4d1d3c4f0c7d1c9dfc5c49ed4d5c3d9d7de"
+        },
+        {
+          "page": "https://wayout.design/insights/why-chasing-brand-trends-costs-you-more-than-it-gives",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#9bf8f4f5effaf8efdbecfae2f4eeefb5fffee8f2fcf5"
+        },
+        {
+          "page": "https://wayout.design/insights/why-im-the-best-web-designer-in-wilmington-nc",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#15767a7b617476615562746c7a60613b7170667c727b"
+        },
+        {
+          "page": "https://wayout.design/insights/why-referrals-dry-up-the-moment-you-stop-asking-for-them",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#3c5f5352485d5f487c4b5d455349481258594f555b52"
+        },
+        {
+          "page": "https://wayout.design/insights?category=branding",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#c9aaa6a7bda8aabd89bea8b0a6bcbde7adacbaa0aea7"
+        },
+        {
+          "page": "https://wayout.design/insights?category=web-design",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#73101c1d071210073304120a1c06075d1716001a141d"
+        },
+        {
+          "page": "https://wayout.design/legal-notice",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#7d1e1213091c1e093d0a1c041208095319180e141a13"
+        },
+        {
+          "page": "https://wayout.design/legal-notice",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#a8cbc7c6dcc9cbdce8dfc9d1c7dddc86cccddbc1cfc6"
+        },
+        {
+          "page": "https://wayout.design/network",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#44272b2a302527300433253d2b31306a2021372d232a"
+        },
+        {
+          "page": "https://wayout.design/network/apply",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#b9dad6d7cdd8dacdf9ced8c0d6cccd97dddccad0ded7"
+        },
+        {
+          "page": "https://wayout.design/privacy-policy",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#a1c2cecfd5c0c2d5e1d6c0d8ced4d58fc5c4d2c8c6cf"
+        },
+        {
+          "page": "https://wayout.design/rebuild",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#ed8e8283998c8e99ad9a8c94829899c389889e848a83"
+        },
+        {
+          "page": "https://wayout.design/services",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#e0838f8e94818394a09781998f9594ce84859389878e"
+        },
+        {
+          "page": "https://wayout.design/services/brand-design",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#42212d2c362321360235233b2d37366c2627312b252c"
+        },
+        {
+          "page": "https://wayout.design/services/consulting",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#482b27263c292b3c083f2931273d3c662c2d3b212f26"
+        },
+        {
+          "page": "https://wayout.design/services/motion-graphics",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#72111d1c061311063205130b1d07065c1617011b151c"
+        },
+        {
+          "page": "https://wayout.design/services/seo-geo",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#d8bbb7b6acb9bbac98afb9a1b7adacf6bcbdabb1bfb6"
+        },
+        {
+          "page": "https://wayout.design/services/web-design",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#7c1f1312081d1f083c0b1d051309085218190f151b12"
+        },
+        {
+          "page": "https://wayout.design/terms-of-service",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#294a46475d484a5d695e4850465c5d074d4c5a404e47"
+        },
+        {
+          "page": "https://wayout.design/work",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#90f3fffee4f1f3e4d0e7f1e9ffe5e4bef4f5e3f9f7fe"
+        },
+        {
+          "page": "https://wayout.design/work/be-social",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#2b4844455f4a485f6b5c4a52445e5f054f4e58424c45"
+        },
+        {
+          "page": "https://wayout.design/work/bless-the-youth",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#90f3fffee4f1f3e4d0e7f1e9ffe5e4bef4f5e3f9f7fe"
+        },
+        {
+          "page": "https://wayout.design/work/conspiracy-board-shop",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#87e4e8e9f3e6e4f3c7f0e6fee8f2f3a9e3e2f4eee0e9"
+        },
+        {
+          "page": "https://wayout.design/work/epoch-bjj",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#9dfef2f3e9fcfee9ddeafce4f2e8e9b3f9f8eef4faf3"
+        },
+        {
+          "page": "https://wayout.design/work/law-offices-of-mary-jordan",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#54373b3a203537201423352d3b21207a3031273d333a"
+        },
+        {
+          "page": "https://wayout.design/work/nest-run-club",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#fb9894958f9a988fbb8c9a82948e8fd59f9e88929c95"
+        },
+        {
+          "page": "https://wayout.design/work/neurodesign-coach",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#34575b5a405557407443554d5b41401a5051475d535a"
+        },
+        {
+          "page": "https://wayout.design/work/rock-hill-finds",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#ccafa3a2b8adafb88cbbadb5a3b9b8e2a8a9bfa5aba2"
+        },
+        {
+          "page": "https://wayout.design/work/tristin-grace-housekeeping",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#8fece0e1fbeeecfbcff8eef6e0fafba1ebeafce6e8e1"
+        },
+        {
+          "page": "https://wayout.design/work/tuning-fork-solutions",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#21424e4f55404255615640584e54550f45445248464f"
+        },
+        {
+          "page": "https://wayout.design/work/wilmington-fc",
+          "link": "https://wayout.design/cdn-cgi/l/email-protection#d0b3bfbea4b1b3a490a7b1a9bfa5a4feb4b5a3b9b7be"
+        }
+      ],
+      "new_pages_missing_alt": [],
+      "fixed_pages_missing_alt": [],
+      "counts": {
+        "pages_crawled": {
+          "now": 54,
+          "was": 54,
+          "delta": 0
+        },
+        "broken_link_count": {
+          "now": 66,
+          "was": 66,
+          "delta": 0
+        },
+        "pages_missing_alt_count": {
+          "now": 54,
+          "was": 54,
+          "delta": 0
+        },
+        "duplicate_meta_description_pages": {
+          "now": 10,
+          "was": 10,
+          "delta": 0
+        },
+        "duplicate_content_pages": {
+          "now": 13,
+          "was": 13,
+          "delta": 0
+        }
+      }
+    }
+  }
+}
